@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+store.db
+invoices/
+.env
+image*.png
